@@ -1,8 +1,7 @@
 header:
   id: research
   title: Research outputs by CORE
-  description: Writing about CORE? Discover our research outputs and cite our work. Below we have listed key articles about CORE by the [Big Scientific Data and Text Analytics group (BSDTAG).](http://bsdtag.kmi.open.ac.uk)
-  image: /images/research-outputs
+  description: Writing about CORE? Discover our research outputs and cite our work. Below we have listed key articles about CORE
 
   links:
     content:
@@ -20,7 +19,3 @@ header:
 #        href: download-statistics
       - title: Supporting research assessment and evaluation
         href: supporting-research-assessment-and-evaluation
-    more: Find more our research outputs at [Big Scientific Data and Text Analytics group website.](http://bsdtag.kmi.open.ac.uk#publications)
-    moreAction:
-      title: find more
-      link: http://bsdtag.kmi.open.ac.uk#publications
