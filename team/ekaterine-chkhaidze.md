@@ -1,5 +1,5 @@
 ---
-first-name: Ekaterine
+first-name: Ekaterina
 last-name: Chkhaidze
 role: Front-end developer
 photo: /images/team/eka.png
