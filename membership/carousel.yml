@@ -1,23 +1,23 @@
 carousel:
   items:
     - img: /images/oxford.svg
-      alt: "oxford"
+      alt: oxford
     - img: /images/cambridgeBg.svg
-      alt: "cambridge"
+      alt: cambridge
     - img: /images/bristol.svg
-      alt: "bristol"
+      alt: bristol
     - img: /images/city.svg
-      alt: "city"
+      alt: city
     - img: /images/george.svg
-      alt: "george"
-    - img: /images/kent.png
-      alt: "kent"
+      alt: george
     - img: /images/lancaster.svg
-      alt: "lancaster"
+      alt: lancaster
     - img: /images/sussex.svg
-      alt: "sussex"
-    - img: /images/belfast.png
-      alt: "belfast"
+      alt: sussex
+    - img: /images/TU_Delf.svg
+      alt: tu-delf
+    - img: /images/glasgow.svg
+      alt: glasgow
   action:
     caption: See all CORE members
-    url: 'https://core.ac.uk/governance/supporters/#membership-list'
+    url: https://core.ac.uk/governance/supporters/#membership-list
