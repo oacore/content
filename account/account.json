@@ -1,0 +1,115 @@
+{
+  "aside": {
+    "kicker": "One account · Your CORE services",
+    "title": "The world’s largest collection of open access research papers",
+    "description": "Access open research with CORE API, download datasets and manage your services in one place.",
+    "features": [
+      {
+        "id": "account",
+        "title": "One account",
+        "text": "One profile for all your CORE services."
+      },
+      {
+        "id": "services",
+        "title": "Your services, connected",
+        "text": "Existing API and Dataset registrations, together."
+      },
+      {
+        "id": "privacy",
+        "title": "Transparent privacy",
+        "text": "Consent choices are separate and can be changed anytime."
+      }
+    ],
+    "signInPrompt": "Already registered? Sign in to CORE",
+    "registerPrompt": "New to CORE? Create an account"
+  },
+  "emailFallback": "your email address",
+  "fields": {
+    "accountName": {
+      "label": "Account name *",
+      "placeholder": "e.g. Dr Jane Doe",
+      "requiredMessage": "Account name is required"
+    },
+    "email": {
+      "label": "Email address *",
+      "placeholder": "name@institution.org",
+      "requiredMessage": "Email address is required",
+      "invalidMessage": "Enter a valid email address"
+    },
+    "organisation": {
+      "label": "Organisation (optional)",
+      "placeholder": "Search by name"
+    },
+    "country": {
+      "label": "Country *",
+      "placeholder": "e.g. United Kingdom",
+      "requiredMessage": "Country is required"
+    },
+    "password": {
+      "label": "Password *",
+      "requiredMessage": "Password is required"
+    },
+    "confirmPassword": {
+      "label": "Confirm password *",
+      "requiredMessage": "Please confirm your password",
+      "mismatchMessage": "Passwords do not match"
+    }
+  },
+  "createAccount": {
+    "kicker": "1 / 3 · Your details",
+    "title": "Create your CORE account",
+    "description": "Create an account to access CORE services. Fields marked * are required.",
+    "organisationHint": "No organisation? Your account will be Personal. A matching university email verifies academic status automatically.",
+    "consents": {
+      "terms": {
+        "label": "I agree to the [CORE Terms & Conditions](/terms). *",
+        "requiredMessage": "Please agree to the Terms & Conditions"
+      },
+      "privacy": {
+        "label": "I consent to necessary personal-data processing as described in the [Privacy Notice](/privacy). *",
+        "requiredMessage": "Please consent to personal data processing"
+      },
+      "productEmails": {
+        "label": "Send me relevant CORE product emails (optional)"
+      },
+      "newsletter": {
+        "label": "Subscribe me to the CORE newsletter (optional)"
+      }
+    },
+    "existingServices": "Already registered for CORE API or Dataset? Use the same email and your existing services will appear automatically.",
+    "submit": "Continue with email"
+  },
+  "verifyEmail": {
+    "kicker": "2 / 3 · Verify email",
+    "title": "Check your inbox",
+    "sentTo": "We’ve sent a verification link to",
+    "instructions": "Open the link in your email to verify your address, then set your password. Your services stay private until verification is complete.",
+    "hint": "Can’t see the email? Check your spam folder or request a new link.",
+    "resend": "Resend verification email",
+    "changeEmail": "Use a different email"
+  },
+  "setPassword": {
+    "kicker": "3 / 3 · Secure your account",
+    "title": "Set your password",
+    "verified": "Email verified:",
+    "description": "Choose a password to finish creating your account.",
+    "hint": "Use at least 12 characters with a number and symbol.",
+    "submit": "Finish and sign in"
+  },
+  "signIn": {
+    "kicker": "Sign in to CORE",
+    "title": "Welcome back",
+    "description": "Sign in to manage your CORE services.",
+    "forgotPassword": "Forgot password?",
+    "submit": "Sign in",
+    "hint": "Already have an account with this email? Sign in here instead of registering again."
+  },
+  "forgotPassword": {
+    "kicker": "Account recovery",
+    "title": "Forgot your password?",
+    "description": "Enter your account email and we’ll send you a password reset link.",
+    "submit": "Send reset link",
+    "backToSignIn": "Back to sign in",
+    "hint": "If an account exists for this address, you’ll receive an email with the next steps."
+  }
+}
