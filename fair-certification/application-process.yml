@@ -4,7 +4,7 @@ application-process:
     - step: 1
       title: Apply for FAIR certification
       description: |
-        Register your interest below or apply for FAIR Certification via your CORE Dashboard account (FAIR certification tab) and arrange payment (free for Sustaining Members).
+        Register your interest below or apply for FAIR Certification via your CORE Dashboard account (FAIR certification tab) and [arrange payment](/services/fair-certification/fees) (free for Sustaining Members).
     - step: 2
       title: CORE team assesses the submission
       description: |

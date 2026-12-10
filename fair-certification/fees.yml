@@ -1,0 +1,17 @@
+fees:
+  title: FAIR Certification fees
+  breadcrumb: Fees
+  groups:
+    - title: Regular fee
+      plans:
+        - price: 2500
+          original: 4000
+          note: "*Early certification discount"
+    - title: Fee for CORE members
+      plans:
+        - title: Supporting
+          price: 1250
+          original: 2000
+          note: "*Early certification discount"
+        - title: Sustaining
+          free: true
