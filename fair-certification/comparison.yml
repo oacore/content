@@ -1,0 +1,91 @@
+comparison:
+  title: What makes CORE FAIR Certification different?
+  headers:
+    - name: Characteristic
+    - name: CORE FAIR Certification
+    - name: Other certification
+  rows:
+    - title: Evidence-based, quantitative assessment
+      descriptionCardTable: |
+        We assess how your repository works in practice, rather than relying primarily on written self-assessments. CORE evaluates your repository's implementation of FAIR-enabling technologies, standards and practices using externally observable evidence and measurable indicators.
+
+        This makes the assessment objective, consistent and repeatable, grounding certification decisions in demonstrable repository capabilities rather than narrative descriptions of compliance.
+      plans:
+        - CORE FAIR Certification
+    - title: Direct assessment against FAIR principles
+      descriptionCardTable: |
+        Our certification framework directly assesses how effectively your repository enables each of the four FAIR principles: Findability, Accessibility, Interoperability and Reusability.
+
+        Each principle is addressed through clearly defined assessment criteria, measurable indicators where applicable, and actionable recommendations, helping you create an environment in which research outputs can become increasingly FAIR.
+      plans:
+        - CORE FAIR Certification
+        - Other certification
+    - title: Greater research visibility and impact
+      descriptionCardTable: |
+        Make your institution's research easier to discover, access and reuse.
+
+        CORE FAIR Certification helps you build a repository whose research outputs are more readily discoverable by scholarly indexing systems, search engines and AI-powered tools.
+
+        By improving your repository's integration into the global research ecosystem, you create opportunities to increase the visibility, reach, reuse and impact of your institution's research.
+      plans:
+        - CORE FAIR Certification
+        - Other certification
+    - title: Technology-powered assessment and rapid feedback
+      descriptionCardTable: |
+        CORE's automated validation technology enables you to identify issues, assess your progress and receive actionable feedback without waiting for manual review of every criterion.
+
+        Improve your repository iteratively, with expert assessment where human judgement is needed.
+      plans:
+        - CORE FAIR Certification
+    - title: Credible certification backed by verifiable evidence
+      descriptionCardTable: |
+        Certification decisions are informed by externally verifiable evidence of your repository's actual capabilities and technical implementation.
+
+        By validating FAIR-enabling capabilities rather than relying solely on written descriptions of institutional practices, CORE reduces the scope for subjective interpretation and inaccurate self-assessment, strengthening confidence in the integrity and credibility of the certification outcome.
+      plans:
+        - CORE FAIR Certification
+        - Other certification
+    - title: Invest your time in FAIRness, not certification bureaucracy
+      descriptionCardTable: |
+        Our streamlined, technology-supported application process minimises administrative overhead.
+
+        Your team can focus its time and resources on making meaningful improvements to your repository rather than preparing extensive certification documentation.
+      plans:
+        - CORE FAIR Certification
+    - title: Publication repository expertise. Broad repository applicability.
+      descriptionCardTable: |
+        Designed with the specific FAIR challenges of scholarly publication repositories in mind, our certification framework supports publication repositories, research data repositories and other types of scholarly repositories.
+
+        It addresses the often-overlooked needs of publication repositories while recognising the increasingly interconnected nature of the scholarly communication ecosystem.
+      plans:
+        - CORE FAIR Certification
+    - title: Built for the future of scholarly communication
+      descriptionCardTable: |
+        Our certification framework incorporates internationally recognised and emerging best practices for open repositories, including best practices for the use of persistent identifiers, advanced metadata profiles, machine-readable licensing, FAIR Signposting and next-generation interoperability protocols.
+
+        Make your repository ready for an increasingly interconnected, machine-actionable and AI-enabled research ecosystem.
+      plans:
+        - CORE FAIR Certification
+    - title: More than a certificate. Expect measurable improvements.
+      descriptionCardTable: |
+        CORE FAIR Certification provides a detailed, data-driven assessment report identifying your repository's strengths, areas for improvement and specific recommendations.
+
+        The objective is not simply to certify your repository, but to help you deliver tangible and measurable improvements to its FAIR-enabling capabilities.
+      plans:
+        - CORE FAIR Certification
+    - title: A clear pathway towards FAIR excellence
+      descriptionCardTable: |
+        FAIRness is a journey, not a binary achievement. Our three certification levels recognise different stages of FAIR maturity, providing clear milestones and encouraging continuous improvement.
+
+        - **Bronze:** Foundational FAIR capabilities.
+        - **Silver:** Strong implementation of FAIR-enabling technologies and practices.
+        - **Gold:** Advanced FAIR maturity and machine-actionability.
+
+        Demonstrate your achievements, build on your progress and work towards the next certification level.
+      plans:
+        - CORE FAIR Certification
+    - title: Community-informed, tested with leading institutions
+      descriptionCardTable: |
+        Developed in consultation with the research repository community and piloted with leading research institutions, including the University of Oxford and the University of Glasgow, our certification framework combines technical rigour with real-world applicability.
+      plans:
+        - CORE FAIR Certification

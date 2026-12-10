@@ -1,0 +1,11 @@
+fair-overview:
+  title: |
+    Demonstrate <span>FAIRness</span>.<br/>Deliver measurable <span>improvements</span>.
+  subtitle: An evidence-based FAIR certification service for publication, research data and other scholarly repositories.
+  description: |
+    CORE FAIR Certification directly assesses how effectively your repository enables research outputs to be Findable, Accessible, Interoperable and Reusable. Combining quantitative assessment, automated validation, expert review and actionable recommendations, CORE helps you demonstrate and improve your repository's FAIR maturity, enhance the visibility of your institution's research and become a more integrated, machine-actionable component of the global research infrastructure.
+  highlight: Spend your time making your repository FAIR, not on certification bureaucracy.
+  items:
+    - title: Evidence-based approach
+    - title: A clear path to FAIR maturity
+    - title: Rapid progress, minimal effort
