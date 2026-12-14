@@ -278,7 +278,7 @@ items:
     subDescription: null
   - title: 4.2. Requirements guidance
     id: requirements-guidance
-    descriptionAbout: >
+    descriptionAbout: >-
       **1. Findable**
 
 
@@ -356,7 +356,7 @@ items:
       **Recommendations**
 
 
-      The Indexing status tab provides a summary of any issue CORE finds while indexing your repository. A common issue is when institutions have more than one repository. CORE identifies some but not all of the repositories, which means the total number it identifies is less than the total in the repositories.
+      The Indexing status tab provides a summary of any issue CORE finds while indexing your repository. A common issue is when institutions have more than one repository. CORE identifies some but not all of the repositories, which means the total number it identifies is less than the total number of repositories.
 
 
       **Compliance criteria**
@@ -443,7 +443,7 @@ items:
       **Recommendations**
 
 
-      Licensing and copyright information may be displayed in a machine-readable way or by a text description. However, text descriptions such as “all rights reserved” may not be specific enough for other users to interpret. Much better is to provide a URL to the relevant Creative Commons licence, for example, for the non-commercial CC-BY licence, [https://creativecommons.org/licenses/by-nc/4.0/](https://creativecommons.org/licenses/by-nc/4.0/). By clicking on this link, a human can see the precise meaning of this licence. Any machine can identify immediately and unambiguously what kind of licence is stated.
+      Licensing and copyright information may be displayed in a machine-readable way or by a text description. However, text descriptions such as “all rights reserved” may not be specific enough for other users to interpret. Much better is to provide a URL to the relevant Creative Commons licence, for example, for the non-commercial CC-BY licence, <https://creativecommons.org/licenses/by-nc/4.0/>. By clicking on this link, a human can see the precise meaning of this licence. Any machine can identify immediately and unambiguously what kind of licence is stated.
 
 
       CORE promotes and advocates for the use of machine-readable licencing descriptions. In particular, we advise the use of the [NISO Access License and Indicators (ALI) Schema](https://www.niso-sts.org/TagLibrary/niso-sts-TL-1-0-html/element/ali-license_ref.html).
@@ -471,7 +471,7 @@ items:
       **Description**
 
 
-      Tools for tracking COUNTER-compliant downloads allow you to demonstrate the value and impact of your institutional repository (IR) by enabling institutional repositories to share and compare usage statistics based on the COUNTER standard.
+      Tools for tracking COUNTER-compliant downloads allow you to demonstrate the value and impact of your institutional repository (IR) by enabling IRs to share and compare standardized usage statistics. While usage metrics do not directly satisfy the Accessibility requirement of the FAIR principles, tracking them provides a data-driven evidence to support and drive institutional commitment to FAIR open access.
 
 
       **Recommendations**
@@ -487,7 +487,7 @@ items:
 
       * **Silver:** No
 
-      * **Gold:** Yes
+      * **Gold:** Criterion temporarily suspended
 
 
       **3. Interoperable**
@@ -515,7 +515,7 @@ items:
 
       * **Silver:** No
 
-      * **Gold:** Yes
+      * **Gold:** No
 
 
       **R(3.2) Do your metadata use COAR vocabularies? (DD)**
@@ -622,7 +622,7 @@ items:
       Ensure that your repository assigns and exposes persistent identifiers (PIDs) for all content objects, such as DOIs or ARKs.
 
 
-      To enrich your metadata with more DOIs, you can go to the DOI tab. It provides a checklist of the number of content objects in your repository which have a DOI. It also identifies (and counts) the number of DOIs that it finds from articles held in other repositories relating to research in your institution.
+      To enrich your metadata with more DOIs, you can go to the **DOI tab**. It provides a checklist of the number of content objects in your repository which have a DOI. It also identifies (and counts) the number of DOIs that it finds from articles held in other repositories relating to research in your institution.
 
 
       **Compliance criteria**
@@ -706,13 +706,14 @@ items:
       Here are some recommendations on how to increase the number of data availability statements in your repository:
 
 
-      1. Include links where applicable to the data set. For example, the paper may state “The data that support the findings of this study are openly available in [repository name] at https://doi.org/[doi]”.
+      1. Include links where applicable to the data set. For example, the paper may state “The data that support the findings of this study are openly available in \[repository name] at https://doi.org/\[doi]”.
 
       2. Provide a dedicated metadata field for the data availability statement, not just full text in the description.
 
-      3. Provide researchers with approved, compliant data availability statement text for all scenarios, such as “Data are openly available in [Repository Name] at [DOI].” and “Data are available upon request due to ethical restrictions. Contact [Email/Data Access Committee].”
+      3. Provide researchers with approved, compliant data availability statement text for all scenarios, such as “Data are openly available in \[Repository Name] at \[DOI].” and “Data are available upon request due to ethical restrictions. Contact \[Email/Data Access Committee].”
 
       4. CORE provides several tools under the [Data Availability Statement identification](https://core.ac.uk/documentation/membership-documentation#das-identification) tab:
+
          * monitoring statistics about data availability statements in your repository
          * Data Availability Statement checker
 
@@ -807,45 +808,13 @@ items:
       * **Gold:** Yes, the policy is used for most of the recent records
 
 
-      **R(5.2) Do you expose metadata about dates of deposit? (OQ)**
+      **R(5.2) Do you provide information about funding bodies for the research outputs? (DD)**
 
 
       **Description**
 
 
-      Exposing metadata about dates of deposit means that the repository clearly records and makes available the date an item was first deposited into the system.
-
-
-      **Recommendations**
-
-
-      This provides provenance information and helps users and aggregators know when the record entered the repository. It is also useful for version control, compliance checking and tracking the research lifecycle. The compliance percentage is reported here just for the sake of completeness, it won’t be used in evaluating your certification submission.
-
-
-      * Configure the repository to automatically capture deposit dates during submission.
-
-      * Ensure the deposit date is included in all exposed metadata formats (OAI-PMH, DataCite, Dublin Core).
-
-      * Regularly audit metadata records to check completeness and identify missing dates.
-
-
-      **Compliance criteria**
-
-
-      * **Bronze:** No
-
-      * **Silver:** Yes. Applies only to UK repositories. Only a recommendation for everybody else. At least 50% of papers deposited after 2025.
-
-      * **Gold:** Yes
-
-
-      **R(5.3) Do you provide information about funding bodies for the research outputs? (OQ)**
-
-
-      **Description**
-
-
-      The repository records and exposes details about the organizations or agencies that financially supported the research.
+      The repository records and exposes details about the organizations or agencies that financially supported the research. This is a data-driven question, we are currently working on an automated calculation to include in the report directly. In the current iteration, we will process this once the application is submitted.
 
 
       **Recommendations**
@@ -861,19 +830,48 @@ items:
 
       * **Silver:** No
 
-      * **Gold:** Yes. For 2020 onwards manuscripts, at least 10% have grant IDs.
+      * **Gold:** Yes, For 2020 onwards manuscripts, at least 10% have grant IDs
 
 
-      **R(5.4) Do you provide in the metadata information about project IDs? (OQ)**
+      **R(5.3) Do you expose metadata about dates of deposit? (OQ)**
 
 
       **Description**
 
 
-      The repository records and exposes identifiers of funded projects associated with research outputs.
+      Exposing metadata about dates of deposit means that the repository clearly records and makes available the date an item was first deposited into the system.
 
 
       **Recommendations**
+
+
+      This provides provenance information and helps users and aggregators know when the record entered the repository. It is also useful for version control, compliance checking and tracking the research lifecycle.  The compliance percentage is reported here just for the sake of completeness, it won’t be used in evaluating your certification submission. 
+
+
+      * Configure the repository to automatically capture deposit dates during submission.
+
+      * Ensure the deposit date is included in all exposed metadata formats (OAI-PMH, DataCite, Dublin Core).
+
+      * Regularly audit metadata records to check completeness and identify missing dates.
+
+
+      **Compliance criteria**
+
+
+      * **Bronze:** No
+
+      * **Silver:** Yes, applies only to UK repositories. Only a recommendation for everybody else. At least 50% of papers deposited after 2025.
+
+      * **Gold:** Yes. 
+
+
+      **R(5.4) Do you provide in the metadata information about project IDs? (OQ)**
+
+
+      **Description:** The repository records and exposes identifiers of funded projects associated with research outputs.
+
+
+      **Recommendations:**
 
 
       * Implement a dedicated metadata field for project IDs alongside funding body details.
@@ -884,17 +882,17 @@ items:
 
       * Where possible, use persistent identifiers for projects: OpenAIRE project IDs, DOIs.
 
-      * Ensure the information is machine-readable and harvestable through OAI-PMH.
+      * Ensure the information is machine-readable and harvestable through OAI-PMH 
 
 
-      **Compliance criteria**
+      **Compliance Criteria:**
 
 
       * **Bronze:** No
 
       * **Silver:** No
 
-      * **Gold:** Yes. For 2020 onwards manuscripts, at least 10% have project information filled in metadata.
+      * **Gold:** Yes, For 2020 onwards manuscripts, at least 10% have project information filled in metadata…
 
 
       **6. Fit for the future**
@@ -906,7 +904,7 @@ items:
       **Description**
 
 
-      [ResourceSync](https://www.openarchives.org/rs/1.1/resourcesync) allows repositories to expose changes to their content and metadata in a structured, machine-readable way. With ResourceSync, external services (such as aggregators, harvesters and preservation systems) can keep their records in sync with the repository by automatically detecting new, updated or deleted items. Unlike OAI-PMH, which focuses on metadata harvesting, ResourceSync provides a more efficient and scalable way to track repository content changes in real time.
+      [ResourceSync](https://www.openarchives.org/rs/1.1/resourcesync) allows repositories to expose changes to their content and metadata in a structured, machine-readable way. With ResourceSync, external services (such as aggregators, harvesters and preservation systems) can keep their records in sync with the repository by automatically detecting new, updated or deleted items. Unlike OAI-PMH, which focuses on metadata harvesting, ResourceSync provides a more efficient and scalable way to track repository content changes in real time. We recognize that the platforms and tools currently utilized by institutions may not support this; however, our objective is to evaluate the institution's readiness and understanding of these technologies.
 
 
       **Recommendations**
@@ -928,7 +926,7 @@ items:
 
       * **Silver:** No
 
-      * **Gold:** Yes
+      * **Gold:** No
 
 
       **R(6.2) Do you support COAR Notify? (OQ)**
@@ -937,7 +935,7 @@ items:
       **Description**
 
 
-      COAR Notify is a protocol developed by the Confederation of Open Access Repositories (COAR) to enable interoperable, event-based communication between repositories, publishers and other scholarly services. It is built on the Linked Data Notifications (LDN) standard and allows repositories to send and receive notifications about research objects. For example, a repository can notify a publisher when a preprint has been deposited or receive a notification when a peer review has been linked to one of its records.
+      COAR Notify is a protocol developed by the Confederation of Open Access Repositories (COAR) to enable interoperable, event-based communication between repositories, publishers and other scholarly services. It is built on the Linked Data Notifications (LDN) standard and allows repositories to send and receive notifications about research objects. For example, a repository can notify a publisher when a preprint has been deposited or receive a notification when a peer review has been linked to one of its records. We recognize that the platforms and tools currently utilized by institutions may not support this; however, our objective is to evaluate the institution's readiness and understanding of these technologies.
 
 
       **Recommendations**
@@ -957,7 +955,7 @@ items:
 
       * **Silver:** No
 
-      * **Gold:** Yes
+      * **Gold:** No
 
 
       **R(6.3) Do you support FAIRiCat? (OQ)**
@@ -966,7 +964,7 @@ items:
       **Description**
 
 
-      FAIRiCat (FAIR Implementation Profile Catalog) is an international initiative led by GO FAIR that provides a registry of FAIR Implementation Profiles (FIPs). Read more at [https://signposting.org/FAIRiCat/](https://signposting.org/FAIRiCat/).
+      FAIRiCat (FAIR Implementation Profile Catalog) is an international initiative led by GO FAIR that provides a registry of FAIR Implementation Profiles (FIPs). Read more at <https://signposting.org/FAIRiCat/>. We recognize that the platforms and tools currently utilized by institutions may not support this; however, our objective is to evaluate the institution's readiness and understanding of these technologies.
 
 
       **Recommendations**
@@ -988,7 +986,7 @@ items:
 
       * **Silver:** No
 
-      * **Gold:** Yes
+      * **Gold:** No
 
 
       **7. Operational / Environmental considerations**
@@ -1009,11 +1007,11 @@ items:
       Define a clear deposit workflow: self-deposit, mediated deposit or curated. Assign repository staff (curators or managers) to review submissions for metadata quality, copyright, licensing and compliance with institutional and funder policies. Provide guidance for depositors: templates, checklists, FAQs.
 
 
-      * **Self-deposited** — by researchers, authors or administrative staff.
+      * **Self-deposited** - by researchers, authors or administrative staff.
 
-      * **Mediated** — by librarians or repository managers on behalf of authors.
+      * **Mediated** - by librarians or repository managers on behalf of authors.
 
-      * **Curated** — before publication to ensure metadata quality, copyright compliance and adherence to repository policies.
+      * **Curated** - before publication to ensure metadata quality, copyright compliance and adherence to repository policies.
 
 
       **Compliance criteria**
@@ -1125,7 +1123,7 @@ items:
 
       * **Bronze:** No
 
-      * **Silver:** Yes. We just want to hear that they are aware.
+      * **Silver:** Yes. 
 
       * **Gold:** Yes
 
@@ -1140,6 +1138,9 @@ items:
 
 
       **Recommendations**
+
+
+      Depending on your institution's setup, this might be a wider effort rather than solely the repository's duty; however, we believe the repository has an important role to play in making sure any campaign is successful.
 
 
       * Promote ORCID awareness through training sessions, repository guides and onboarding materials.
@@ -1162,7 +1163,7 @@ items:
 
       * **Silver:** No
 
-      * **Gold:** Yes. We just want to hear that they are making it possible to provide ORCID within their repository systems.
+      * **Gold:** Yes. We just want to hear that you are making it possible to provide ORCID within your repository systems.
 
 
       **R(7.6) What are you doing to promote FAIR principles? (OQ)**
@@ -1175,6 +1176,9 @@ items:
 
 
       **Recommendations**
+
+
+      This should be a wider effort rather than solely the repository's duty; however, we believe the repository has an important role to play.
 
 
       * **Clear policies** — Publish policies that explicitly reference FAIR principles (metadata quality, licensing, preservation).
@@ -1218,6 +1222,9 @@ items:
       **Recommendations**
 
 
+      Depending on your institution's setup, this might be a wider effort rather than solely the repository's duty; however, we believe the repository has an important role to play in making sure research is reproducible.
+
+
       * Require or encourage Data Availability Statements linking publications to underlying datasets.
 
       * Enable persistent identifiers (DOIs for publications and datasets, ORCID for authors, ROR for institutions) to ensure reliable attribution and referencing.
@@ -1257,6 +1264,9 @@ items:
 
 
       **Recommendations**
+
+
+      This should be a wider effort rather than solely the repository's duty; however, we believe the repository has an important role to play.
 
 
       * Adopt an institutional Open Science policy aligned with national and European guidelines (EOSC, Plan S).
@@ -1318,17 +1328,7 @@ items:
     images: null
     subTitle: null
     subDescription: null
-  - title: 5.2. Administrative fee
-    id: administrative-fee
-    descriptionAbout: The administrative fee for FAIR Repository Certification
-      varies based on the repository's size and country of origin. This
-      certification is included with Sustaining Membership, and Supporting
-      Members are eligible for a 50% discount. Supporting Members pay 50% of the
-      fee for their band and country group.
-    images: null
-    subTitle: null
-    subDescription: null
-  - title: 5.3. Assessment Methodology and Timeline
+  - title: 5.2. Assessment Methodology and Timeline
     id: assessment
     descriptionAbout: >
       The FAIR Repository Certification process is a comprehensive, multi-stage
@@ -1364,7 +1364,7 @@ items:
     images: null
     subTitle: null
     subDescription: null
-  - title: 5.4. Eligible repositories
+  - title: 5.3. Eligible repositories
     id: eligible-repositories
     descriptionAbout: >
       The CORE FAIR Certification programme is primarily designed for
@@ -1373,7 +1373,7 @@ items:
     images: null
     subTitle: null
     subDescription: null
-  - title: 5.5. Certification Deliverables
+  - title: 5.4. Certification Deliverables
     id: deliverables
     descriptionAbout: >
       Upon successful completion of the FAIR certification process, your
@@ -1389,7 +1389,7 @@ items:
     images: null
     subTitle: null
     subDescription: null
-  - title: 5.6. Upgrading your certification
+  - title: 5.5. Upgrading your certification
     id: upgrading
     descriptionAbout: >
       Repositories can advance their FAIR maturity over time. If you wish to
