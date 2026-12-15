@@ -1,0 +1,511 @@
+{
+  "appBar": {
+    "title": "CORE Account",
+    "settingsLabel": "Account settings",
+    "signOut": "Sign out"
+  },
+  "accountTypes": {
+    "personal": "Personal",
+    "academic": "Academic",
+    "nonAcademic": "Non-academic"
+  },
+  "nav": {
+    "label": "Account navigation",
+    "myServices": "My services",
+    "api": "API",
+    "dataset": "Dataset",
+    "subscribe": "Subscribe to services",
+    "myAccount": "My account",
+    "settings": "Settings"
+  },
+  "statuses": {
+    "notSubscribed": "Not subscribed",
+    "active": "Active",
+    "available": "Available",
+    "notPurchased": "Not purchased"
+  },
+  "myServices": {
+    "title": "My services",
+    "description": "Your CORE services, together in one account.",
+    "linkedDescription": "Access your connected services and manage your subscriptions.",
+    "empty": {
+      "title": "Start exploring our research services",
+      "text": "You don’t have any active services yet. Subscribe to CORE API or Dataset to get started.",
+      "action": "Explore services"
+    },
+    "alreadyUsing": {
+      "title": "Already using CORE?",
+      "text": "API and Dataset registrations using {email} are linked automatically. Registered with a different email? Contact CORE to link them.",
+      "action": "Contact CORE",
+      "href": "/about#contact"
+    },
+    "linkedNotice": {
+      "title": "Your existing CORE registrations are connected.",
+      "text": "We matched your API and Dataset registrations to {email}."
+    },
+    "services": {
+      "api": {
+        "title": "CORE API",
+        "description": "Programmatic access to enriched open-research metadata and full text.",
+        "action": "View API details"
+      },
+      "dataset": {
+        "title": "CORE Dataset",
+        "description": "Download Metadata and Works datasets for your research.",
+        "action": "View datasets"
+      }
+    },
+    "planLabel": "{plan} plan",
+    "freeAccess": "Free access",
+    "subscribed": "Subscribed {date}",
+    "expires": "Expires {date}",
+    "subscribeAnother": "Subscribe to another service"
+  },
+  "subscribe": {
+    "title": "Subscribe to services",
+    "description": "Find the right access to the world’s largest collection of open research.",
+    "actions": {
+      "subscribe": "Subscribe",
+      "viewDetails": "View details",
+      "hideDetails": "Hide details"
+    },
+    "subscribedOn": "Subscribed on",
+    "activeUntil": "Active until",
+    "currentPlan": "Current plan",
+    "services": {
+      "api": {
+        "title": "API",
+        "description": "Programmatic access to enriched open-research metadata and full text."
+      },
+      "dataset": {
+        "title": "Dataset",
+        "description": "Downloadable research metadata and full-text datasets for analysis."
+      },
+      "fastSync": {
+        "title": "FastSync",
+        "description": "Incremental high-speed repository synchronisation with CORE.",
+        "details": "FastSync provides you with:\n\n- Ability to keep in sync with CORE, receiving updates as frequently as desired.\n- An initial data dump and a client for incremental updates.\n- Technical support for the duration of the service.\n\nIf you are interested in more information about CORE FastSync or would like to subscribe [Contact us](/about#contact)."
+      }
+    },
+    "enterprise": {
+      "title": "Recommended for enterprise",
+      "description": "Managed access for organisations that need large-scale data synchronisation."
+    },
+    "offers": {
+      "personal": {
+        "api": [
+          {
+            "id": "personal",
+            "caption": "",
+            "name": "Personal",
+            "value": "1K",
+            "unit": "tokens/day",
+            "text": "[CORE’s Terms of Use](/terms) applies.",
+            "available": true,
+            "action": {
+              "label": "Subscribe",
+              "type": "subscribe"
+            }
+          },
+          {
+            "id": "academic",
+            "caption": "*academic account is required",
+            "name": "Academic",
+            "value": "5K-200K",
+            "unit": "tokens/day",
+            "text": "Available only for academic institutions.",
+            "available": false,
+            "action": {
+              "label": "Register academic account",
+              "type": "register"
+            }
+          },
+          {
+            "id": "nonAcademic",
+            "caption": "30 Day Free Trial",
+            "name": "Non-academic",
+            "value": "200K and more",
+            "unit": "tokens/day",
+            "text": "For non-academic organisations",
+            "available": false,
+            "action": {
+              "label": "Register company account",
+              "type": "register"
+            }
+          }
+        ],
+        "dataset": [
+          {
+            "id": "metadata",
+            "caption": "October 2026",
+            "name": "Metadata dataset",
+            "text": "Contains only metadata.",
+            "sizes": [
+              {
+                "value": "749 GB",
+                "label": "compressed"
+              },
+              {
+                "value": "2.7 TB",
+                "label": "extracted"
+              }
+            ],
+            "available": true,
+            "action": {
+              "label": "Subscribe",
+              "type": "subscribe"
+            }
+          },
+          {
+            "id": "works",
+            "caption": "October 2026",
+            "name": "Works dataset",
+            "text": "Contains only metadata.",
+            "sizes": [
+              {
+                "value": "749 GB",
+                "label": "compressed"
+              },
+              {
+                "value": "2.7 TB",
+                "label": "extracted"
+              }
+            ],
+            "available": true,
+            "action": {
+              "label": "Subscribe",
+              "type": "subscribe"
+            }
+          },
+          {
+            "id": "fullText",
+            "caption": "For non-academic organisations",
+            "name": "Full text dataset",
+            "text": "Contains full text",
+            "sizes": [
+              {
+                "value": "749 GB",
+                "label": "compressed"
+              },
+              {
+                "value": "2.7 TB",
+                "label": "extracted"
+              }
+            ],
+            "available": false,
+            "action": {
+              "label": "Register company account",
+              "type": "register"
+            }
+          }
+        ],
+        "fastSyncActions": [
+          "viewDetails"
+        ]
+      },
+      "academic": {
+        "api": [
+          {
+            "id": "academic",
+            "caption": "Available",
+            "name": "Academic",
+            "value": "5K-200K",
+            "unit": "tokens/day",
+            "text": "*200K rate limit for Supporting and Sustaining members",
+            "available": true,
+            "action": {
+              "label": "Subscribe",
+              "type": "subscribe"
+            }
+          },
+          {
+            "id": "nonAcademic",
+            "caption": "30 Day Free Trial",
+            "name": "Non-academic",
+            "value": "200K and more",
+            "unit": "tokens/day",
+            "text": "For non-academic organisations",
+            "available": false,
+            "action": {
+              "label": "Register non-academic account",
+              "type": "register"
+            }
+          }
+        ],
+        "dataset": [
+          {
+            "id": "metadata",
+            "caption": "October 2026",
+            "name": "Metadata dataset",
+            "text": "Contains only metadata.",
+            "sizes": [
+              {
+                "value": "749 GB",
+                "label": "compressed"
+              },
+              {
+                "value": "2.7 TB",
+                "label": "extracted"
+              }
+            ],
+            "available": true,
+            "action": {
+              "label": "Subscribe",
+              "type": "subscribe"
+            }
+          },
+          {
+            "id": "works",
+            "caption": "October 2026",
+            "name": "Works dataset",
+            "text": "Contains only metadata.",
+            "sizes": [
+              {
+                "value": "749 GB",
+                "label": "compressed"
+              },
+              {
+                "value": "2.7 TB",
+                "label": "extracted"
+              }
+            ],
+            "available": true,
+            "action": {
+              "label": "Subscribe",
+              "type": "subscribe"
+            }
+          },
+          {
+            "id": "fullText",
+            "caption": "Available for Sustaining members only",
+            "name": "Full text dataset",
+            "text": "Contains full text",
+            "sizes": [
+              {
+                "value": "749 GB",
+                "label": "compressed"
+              },
+              {
+                "value": "2.7 TB",
+                "label": "extracted"
+              }
+            ],
+            "available": true,
+            "action": {
+              "label": "Register your interest",
+              "type": "register"
+            }
+          }
+        ],
+        "fastSyncActions": [
+          "subscribe",
+          "viewDetails"
+        ]
+      },
+      "nonAcademic": {
+        "api": [
+          {
+            "id": "nonAcademic",
+            "caption": "30 Day Free Trial",
+            "name": "Non-academic",
+            "value": "200K and more",
+            "unit": "tokens/day",
+            "text": "For non-academic organisations",
+            "available": true,
+            "action": {
+              "label": "Subscribe",
+              "type": "subscribe"
+            }
+          }
+        ],
+        "dataset": [
+          {
+            "id": "metadata",
+            "caption": "October 2026",
+            "name": "Metadata dataset",
+            "text": "Contains only metadata.",
+            "sizes": [
+              {
+                "value": "749 GB",
+                "label": "compressed"
+              },
+              {
+                "value": "2.7 TB",
+                "label": "extracted"
+              }
+            ],
+            "available": true,
+            "action": {
+              "label": "Subscribe",
+              "type": "subscribe"
+            }
+          },
+          {
+            "id": "works",
+            "caption": "October 2026",
+            "name": "Works dataset",
+            "text": "Contains only metadata.",
+            "sizes": [
+              {
+                "value": "749 GB",
+                "label": "compressed"
+              },
+              {
+                "value": "2.7 TB",
+                "label": "extracted"
+              }
+            ],
+            "available": true,
+            "action": {
+              "label": "Subscribe",
+              "type": "subscribe"
+            }
+          },
+          {
+            "id": "fullText",
+            "caption": "October 2026",
+            "name": "Full text dataset",
+            "text": "Contains full text",
+            "sizes": [
+              {
+                "value": "749 GB",
+                "label": "compressed"
+              },
+              {
+                "value": "2.7 TB",
+                "label": "extracted"
+              }
+            ],
+            "available": true,
+            "action": {
+              "label": "Upgrade to access",
+              "type": "upgrade"
+            }
+          }
+        ],
+        "fastSyncActions": [
+          "subscribe",
+          "viewDetails"
+        ]
+      }
+    },
+    "modals": {
+      "personal": {
+        "api": {
+          "title": "Subscribe to CORE API (Personal)",
+          "intro": "By registering as a personal user, you certify that:\n\n- You will only use CORE in your own personal capacity for the purposes of your own study or research. This research is not conducted for an academic institution or in pursuit of an academic degree nor for a non-academic institution.\n- The results of your work will not contribute to the effort of any private or public organisation.\n- Your work is not funded by any organisations, for instance, it is not conducted as part of a research grant or funded or financially supported by anyone.\n- Your use of the CORE Data will not develop any publicly facing service or a service that supports a third-party organisation.\n- You understand the [rate limits](/services/api#rate-limits) for personal use and will not take any action to circumvent them, for instance by registering multiple accounts or by any other means.",
+          "consents": [
+            "You have read and will comply with all applicable legislation and [CORE’s Terms & Conditions](/terms).",
+            "You certify that failure to provide accurate information or letting us know if your use case no longer satisfies the above conditions is considered a violation of [CORE’s Terms of Use](/terms) and that there might be consequences arising from such unauthorised use."
+          ],
+          "useCaseHint": "Min 150 symbols."
+        },
+        "dataset": {
+          "title": "Tell us about yourself",
+          "intro": "By registering as a personal user, you certify that:\n\n- You will only use CORE in your own personal capacity for the purposes of your own study or research. This research is not conducted for an academic institution or in pursuit of an academic degree nor for a non-academic institution.\n- The results of your work will not contribute to the effort of any private or public organisation.\n- Your work is not funded by any organisations, for instance, it is not conducted as part of a research grant or funded or financially supported by anyone.\n- Your use of the CORE Data will not develop any publicly facing service or a service that supports a third-party organisation.\n- You understand the [rate limits](/services/api#rate-limits) for personal use and will not take any action to circumvent them, for instance by registering multiple accounts or by any other means.",
+          "consents": [
+            "You have read and will comply with all applicable legislation and [CORE’s Terms & Conditions](/terms).",
+            "You certify that failure to provide accurate information or letting us know if your use case no longer satisfies the above conditions is considered a violation of [CORE’s Terms of Use](/terms) and that there might be consequences arising from such unauthorised use."
+          ],
+          "useCaseHint": "Min 150 words."
+        }
+      },
+      "academic": {
+        "api": {
+          "title": "Subscribe to CORE API (Academic)",
+          "boxTitle": "Membership",
+          "box": "We provide access with substantial higher rate limits and dedicated support for the CORE API to our [Supporting and Sustaining](/membership) members. Our member institutions are included in this [list](/membership#members).\n\n**If your institution is not our member yet**, please provide us with an email for a representative from your Library, Research Office or equivalent as they may be interested in subscribing to our [Membership](/membership) programme, increasing your rate limit and delivering wide range of additional benefits to your institution.\n\n**If your institution is a [member](/membership#members)** you don’t need to provide us with the email for your library contact in the field below.",
+          "libraryEmail": true,
+          "useCaseHint": "Min 150 symbols.",
+          "boxInfo": true
+        },
+        "dataset": {
+          "title": "Tell us about yourself",
+          "boxTitle": "Membership",
+          "box": "Our [ODC-By datasets](/documentation/dataset) are free for everyone. Additionally, our [Sustaining](/membership) members can download all of the CORE Datasets.\n\n**If your institution is not our member yet**, and you wish to obtain access to all the datasets, then please provide us with an email for a representative from your Library, Research Office or equivalent as they may be interested in subscribing.\n\nDon’t worry, you can still download our ODC-by datasets, while we are discussing the CORE membership for your institution.\n\n**If your institution is a member** you don’t need to provide us with the email for your library contact in the field below.",
+          "libraryEmail": true,
+          "useCaseHint": "Min 150 words.",
+          "boxInfo": true
+        }
+      },
+      "nonAcademic": {
+        "api": {
+          "title": "Tell us about yourself",
+          "boxTitle": "30 Day Free Trial",
+          "box": "Register below to access the CORE API for free for the first 30 days. Read [Terms & Conditions](/terms) for more details.",
+          "useCaseHint": "Min 150 words."
+        },
+        "dataset": {
+          "title": "Tell us about yourself",
+          "useCaseHint": "Min 150 words."
+        }
+      }
+    },
+    "modalFields": {
+      "libraryEmail": "Could you please provide us with the email for your library contact?",
+      "libraryEmailInvalid": "Enter a valid email address",
+      "useCase": "Describe the use case in which you would like to use CORE data",
+      "useCaseRequired": "Please describe your use case",
+      "consentRequired": "Please confirm to continue",
+      "cancel": "Cancel",
+      "continue": "Continue",
+      "membershipInfo": "About CORE membership"
+    }
+  },
+  "api": {
+    "title": "CORE API",
+    "description": "Monitor API entitlement, monthly request quota and credentials for Open Knowledge Lab.",
+    "documentation": "API documentation",
+    "documentationHref": "/documentation/api",
+    "trial": {
+      "title": "{days} days left in your {plan} trial",
+      "text": "The CORE team will contact you about an Enterprise agreement. Limits follow the current API documentation.",
+      "action": "Contact CORE",
+      "href": "/about#contact"
+    },
+    "plan": "Plan",
+    "rateLimits": "Rate limits",
+    "rateUnit": "tokens per day",
+    "upgrade": "Upgrade",
+    "keys": {
+      "title": "API keys",
+      "description": "Keep credentials private. Production keys are shown once.",
+      "create": "Create key",
+      "rotate": "Rotate",
+      "created": "Created {date}",
+      "lastUsed": "last used {time}"
+    },
+    "build": {
+      "title": "Build with CORE API",
+      "text": "Find endpoints and examples in the API documentation. Current limits come from the shared rate-limit definitions; response headers show the limit and remaining allowance.",
+      "action": "Open API documentation"
+    }
+  },
+  "dataset": {
+    "title": "CORE Dataset",
+    "description": "Bulk access to the CORE research corpus through managed downloads.",
+    "documentation": "Dataset documentation",
+    "documentationHref": "/documentation/dataset",
+    "download": "Download",
+    "upgrade": "Upgrade to access",
+    "archived": {
+      "title": "Archived datasets:",
+      "viewAll": "View all files",
+      "columns": {
+        "file": "File",
+        "format": "Format",
+        "size": "Size",
+        "released": "Released",
+        "access": "Access"
+      },
+      "downloadLabel": "Download {file}"
+    },
+    "howToDownload": {
+      "title": "How to download dataset",
+      "instructions": "We recommend you download the files using `CURL` or `WGET`.\n\nSince we changed the structure of **Dataset 2024**, you don't need to download one big archive; now, you can download smaller parts individually.\n\nRequired credentials to gain access to the list of batches:\n\n- https://core.ac.uk/[link]/dataset_index.xml,\n- [username]\n- [password]\n\n**The link and credentials will be shared with you via email.**",
+      "exampleTitle": "Example:",
+      "example": "Example to download one single Dataset archive:\n\n- **wget** -c https://[user]:[password]@core.ac.uk/[link]/[batch-name].tar.gz\n- **curl** -L -O -C - https://[user]:[password]@core.ac.uk/[link]/[batch-name].tar.gz\n\nTo download all archives, you can save and parse the `dataset_index.xml` file with links for archives",
+      "close": "Close"
+    }
+  }
+}
