@@ -14,6 +14,7 @@
     "myServices": "My services",
     "api": "API",
     "dataset": "Dataset",
+    "fastSync": "FastSync",
     "subscribe": "Subscribe to services",
     "myAccount": "My account",
     "settings": "Settings"
@@ -53,6 +54,11 @@
         "title": "CORE Dataset",
         "description": "Download Metadata and Works datasets for your research.",
         "action": "View datasets"
+      },
+      "fastSync": {
+        "title": "CORE FastSync",
+        "description": "Incremental high-speed repository synchronisation with CORE.",
+        "action": "View FastSync details"
       }
     },
     "planLabel": "{plan} plan",
