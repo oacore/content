@@ -47,7 +47,8 @@
     },
     "password": {
       "label": "Password *",
-      "requiredMessage": "Password is required"
+      "requiredMessage": "Password is required",
+      "invalidMessage": "Use at least 12 characters with a number and symbol"
     },
     "confirmPassword": {
       "label": "Confirm password *",
@@ -77,6 +78,7 @@
       }
     },
     "existingServices": "Already registered for CORE API or Dataset? Use the same email and your existing services will appear automatically.",
+    "errorMessage": "We could not process your request. Please try again later.",
     "submit": "Continue with email"
   },
   "verifyEmail": {
@@ -94,6 +96,9 @@
     "verified": "Email verified:",
     "description": "Choose a password to finish creating your account.",
     "hint": "Use at least 12 characters with a number and symbol.",
+    "expiredMessage": "This verification link is invalid or has expired. Please register again to get a new one.",
+    "errorMessage": "We could not process your request. Please try again later.",
+    "startAgain": "Back to registration",
     "submit": "Finish and sign in"
   },
   "signIn": {
