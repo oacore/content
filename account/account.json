@@ -88,6 +88,8 @@
     "instructions": "Open the link in your email to verify your address, then set your password. Your services stay private until verification is complete.",
     "hint": "Can’t see the email? Check your spam folder or request a new link.",
     "resend": "Resend verification email",
+    "resentMessage": "We’ve sent you a new verification link. Please check your inbox.",
+    "errorMessage": "We could not send a new link. Please try again later.",
     "changeEmail": "Use a different email"
   },
   "setPassword": {
@@ -106,6 +108,8 @@
     "title": "Welcome back",
     "description": "Sign in to manage your CORE services.",
     "forgotPassword": "Forgot password?",
+    "invalidMessage": "The email or password is incorrect.",
+    "errorMessage": "We could not process your request. Please try again later.",
     "submit": "Sign in",
     "hint": "Already have an account with this email? Sign in here instead of registering again."
   },
