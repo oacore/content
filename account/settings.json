@@ -1,0 +1,84 @@
+{
+  "title": "Settings",
+  "description": "Manage your profile, password and privacy choices.",
+  "profile": {
+    "title": "Profile",
+    "edit": "Edit profile",
+    "accountName": "Account name",
+    "email": "Email",
+    "organisation": "Organisation",
+    "country": "Country",
+    "accountType": "Account type"
+  },
+  "privacy": {
+    "title": "GDPR & privacy",
+    "accepted": "Accepted {date}",
+    "view": "View",
+    "notice": {
+      "label": "Privacy notice",
+      "href": "/privacy"
+    },
+    "terms": {
+      "label": "Terms & Conditions",
+      "href": "/terms"
+    }
+  },
+  "security": {
+    "title": "Password & security",
+    "description": "Use a strong, unique password to protect your account.",
+    "password": "Password",
+    "changed": "Changed {date}",
+    "change": "Change"
+  },
+  "communication": {
+    "title": "Communication preferences",
+    "productEmails": "Send me relevant CORE product emails",
+    "newsletter": "Subscribe me to the CORE newsletter",
+    "note": "Optional emails do not affect service access. You’ll still receive essential account and service messages."
+  },
+  "deletion": {
+    "title": "Delete account",
+    "description": "Close your account and start the data-erasure process. Review what happens to your service access before continuing.",
+    "action": "Delete account"
+  },
+  "support": {
+    "title": "Research or Enterprise account?",
+    "description": "Email changes are handled by CORE for Research and Enterprise accounts, including trials. Contact the team instead of editing your account email.",
+    "action": "Contact CORE",
+    "href": "/about#contact"
+  },
+  "changePasswordModal": {
+    "title": "Change password",
+    "description": "Enter your current password, then choose a new one.",
+    "currentPassword": {
+      "label": "Current password",
+      "requiredMessage": "Current password is required"
+    },
+    "newPassword": {
+      "label": "New password",
+      "hint": "Use at least 12 characters with a number and symbol.",
+      "requiredMessage": "New password is required",
+      "invalidMessage": "Use at least 12 characters with a number and symbol"
+    },
+    "confirmPassword": {
+      "label": "Confirm new password",
+      "requiredMessage": "Please confirm your new password",
+      "mismatchMessage": "Passwords do not match"
+    },
+    "cancel": "Cancel",
+    "submit": "Save password"
+  },
+  "deleteAccountModal": {
+    "kicker": "Account deletion",
+    "title": "Delete your CORE account?",
+    "warning": "Deleting your account closes access and starts the data-erasure process. This affects the services linked to your account.",
+    "help": "Contact CORE if you need help with your data or organisation’s service access before continuing.",
+    "confirmation": {
+      "label": "Type DELETE to confirm",
+      "value": "DELETE",
+      "invalidMessage": "Type DELETE to confirm"
+    },
+    "cancel": "Keep my account",
+    "submit": "Delete account"
+  }
+}
