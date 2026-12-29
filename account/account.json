@@ -25,6 +25,9 @@
   },
   "emailFallback": "your email address",
   "fields": {
+    "accountType": {
+      "label": "Account type *"
+    },
     "accountName": {
       "label": "Account name *",
       "placeholder": "e.g. Dr Jane Doe",
@@ -34,11 +37,16 @@
       "label": "Email address *",
       "placeholder": "name@institution.org",
       "requiredMessage": "Email address is required",
-      "invalidMessage": "Enter a valid email address"
+      "invalidMessage": "Enter a valid email address",
+      "institutionMessage": "The email address you provided must belong to the institution you selected. Please use an institutional email address associated with this organisation. There might be legitimate reason for having a different email from your institution, if this is the case please contact us to request institutional access."
     },
     "organisation": {
-      "label": "Organisation (optional)",
+      "label": "Organisation",
       "placeholder": "Search by name"
+    },
+    "organisationName": {
+      "label": "Organisation",
+      "placeholder": "Organisation name"
     },
     "country": {
       "label": "Country *",
@@ -60,7 +68,24 @@
     "kicker": "1 / 3 · Your details",
     "title": "Create your CORE account",
     "description": "Create an account to access CORE services. Fields marked * are required.",
-    "organisationHint": "No organisation? Your account will be Personal. A matching university email verifies academic status automatically.",
+    "accountTypes": [
+      {
+        "id": "personal",
+        "label": "Personal",
+        "description": "For personal purposes only (e.g. study or research). Read more about [Account types](/services/api)."
+      },
+      {
+        "id": "academic",
+        "label": "Academic",
+        "description": "For users affiliated with an academic institution. Read more about [Account types](/services/api)."
+      },
+      {
+        "id": "nonAcademic",
+        "label": "Non-Academic",
+        "description": "For organisations developing products, services, or software using CORE data. Read more about [Account types](/services/api)."
+      }
+    ],
+    "academicHint": "Academic status is verified automatically when your email matches your university.",
     "consents": {
       "terms": {
         "label": "I agree to the [CORE Terms & Conditions](/terms). *",
