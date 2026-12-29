@@ -4,9 +4,13 @@
   "profile": {
     "title": "Profile",
     "edit": "Edit profile",
+    "save": "Save",
+    "notEditable": "This field can’t be edited.",
     "accountName": "Account name",
+    "accountNameRequiredMessage": "Account name is required",
     "email": "Email",
     "organisation": "Organisation",
+    "organisationPlaceholder": "Search by name",
     "country": "Country",
     "accountType": "Account type"
   },
